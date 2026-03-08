@@ -3,6 +3,10 @@
 A **production-ready** MERN stack movie platform inspired by Netflix/IMDb. Discover movies, watch trailers, manage favorites, and more.
 
 ---
+## 🌐 Live Demo
+
+Frontend: https://cineverse-movie-platform.vercel.app  
+Backend API: https://cineverse-movie-platform.onrender.com/api/health
 
 ## 🌟 Features
 
@@ -55,6 +59,18 @@ movie-platform/
 ```
 
 ---
+
+## 📸 Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Movie Details
+![Movie Details](screenshots/movie-detail.png)
+
+### Admin Panel
+![Admin](screenshots/admin-panel.png)
+
 
 ## ⚙️ Environment Variables
 
@@ -241,6 +257,14 @@ db.users.updateOne(
 
 ## 🚢 Deployment
 
+## 🏗️ Architecture
+
+Frontend (Vercel)  
+⬇  
+Backend API (Render)  
+⬇  
+Database (MongoDB Atlas)
+
 ### Backend (Render / Railway / Fly.io)
 
 1. Set all environment variables in dashboard
@@ -295,4 +319,10 @@ db.users.updateOne(
 
 ---
 
+## 👨‍💻 Author
+
+**Sanjeev Jaiswal**
+
+- GitHub: https://github.com/sanjeevjaiswal2005
+- LinkedIn: https://www.linkedin.com/in/sanjeev-jaiswal2005/
 Built with ❤️ — Powered by TMDB
